@@ -461,6 +461,7 @@ img {
 
 .menu .section__title {
   color: var(--white-color);
+  margin-bottom: 1.5rem;
 }
 
 /* Swiper class */
