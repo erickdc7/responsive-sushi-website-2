@@ -459,6 +459,10 @@ img {
   background-color: var(--first-color);
 }
 
+.menu .section__title {
+  color: var(--white-color);
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
