@@ -455,6 +455,9 @@ img {
 }
 
 /*=============== MENU SECTION ===============*/
+.menu {
+  background-color: var(--first-color);
+}
 
 /* Swiper class */
 
