@@ -482,6 +482,11 @@ img {
   left: 0;
 }
 
+.menu__text-2 {
+  right: 0;
+  bottom: 4rem;
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
