@@ -469,6 +469,13 @@ img {
   padding-bottom: 3rem;
 }
 
+.menu__text-1,
+.menu__text-2 {
+  position: absolute;
+  font-size: 10rem;
+  font-weight: var(--font-medium);
+  color: var(--first-color-alt);
+}
 
 /* Swiper class */
 
