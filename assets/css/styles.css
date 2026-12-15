@@ -510,6 +510,10 @@ img {
     color 0.4s;
 }
 
+.menu__button img {
+  width: 30px;
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
