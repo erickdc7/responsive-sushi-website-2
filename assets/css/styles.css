@@ -487,6 +487,12 @@ img {
   bottom: 4rem;
 }
 
+.menu__tabs,
+.menu__content {
+  position: relative;
+  z-index: 10;
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
