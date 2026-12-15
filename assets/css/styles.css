@@ -464,6 +464,11 @@ img {
   margin-bottom: 1.5rem;
 }
 
+.menu__container {
+  position: relative;
+  padding-bottom: 3rem;
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
