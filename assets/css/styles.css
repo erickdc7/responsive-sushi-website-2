@@ -514,6 +514,11 @@ img {
   width: 30px;
 }
 
+.menu__button:hover {
+  background-color: var(--white-color);
+  color: var(--first-color);
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
