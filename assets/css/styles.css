@@ -477,6 +477,11 @@ img {
   color: var(--first-color-alt);
 }
 
+.menu__text-1 {
+  top: -4rem;
+  left: 0;
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
