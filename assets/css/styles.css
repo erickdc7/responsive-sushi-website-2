@@ -526,6 +526,13 @@ img {
   gap: 1.5rem;
 }
 
+.menu__card {
+  background-color: hsla(358, 54%, 98%, 0.2);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  transition: background-color 0.4s;
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
