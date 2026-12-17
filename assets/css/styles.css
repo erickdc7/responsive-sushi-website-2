@@ -519,6 +519,13 @@ img {
   color: var(--first-color);
 }
 
+.menu__cards {
+  display: grid;
+  grid-template-columns: 238px;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
