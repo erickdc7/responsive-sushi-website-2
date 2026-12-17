@@ -560,6 +560,12 @@ img {
   margin-block: 1.25rem 0.75rem;
 }
 
+.menu__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
