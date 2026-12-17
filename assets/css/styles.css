@@ -543,6 +543,10 @@ img {
   transition: background-color 0.4s;
 }
 
+.menu__img {
+  width: 120px;
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
