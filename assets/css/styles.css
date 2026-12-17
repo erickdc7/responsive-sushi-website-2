@@ -547,6 +547,13 @@ img {
   width: 120px;
 }
 
+.menu__name,
+.menu__price,
+.menu__stock {
+  color: var(--white-color);
+  transition: color 0.4s;
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
