@@ -570,6 +570,11 @@ img {
   font-size: var(--h2-font-size);
 }
 
+.menu__stock {
+  font-size: var(--small-font-size);
+  font-weight: var(--font-semi-bold);
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
