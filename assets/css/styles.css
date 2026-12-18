@@ -566,6 +566,10 @@ img {
   align-items: center;
 }
 
+.menu__price {
+  font-size: var(--h2-font-size);
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
