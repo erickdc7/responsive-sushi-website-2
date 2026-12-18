@@ -591,6 +591,10 @@ img {
   color: var(--first-color);
 }
 
+.menu__card:hover .menu__stock {
+  color: var(--text-color);
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
