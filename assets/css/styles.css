@@ -575,6 +575,10 @@ img {
   font-weight: var(--font-semi-bold);
 }
 
+.menu__card:hover {
+  background-color: var(--white-color);
+}
+
 /* Swiper class */
 
 /*=============== NEW SECTION ===============*/
