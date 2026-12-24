@@ -38,7 +38,9 @@ const scrollHeader = () => {
 window.addEventListener('scroll', scrollHeader)
 
 /*=============== SWIPER MENU ===============*/
-
+const swiperTabs = new Swiper('.menu_tabs', {
+    slidesPerView: 'auto'
+});
 
 /*=============== SHOW SCROLL UP ===============*/
 
