@@ -596,6 +596,9 @@ img {
 }
 
 /* Swiper class */
+.menu__tabs {
+  overflow: initial;
+}
 
 /*=============== NEW SECTION ===============*/
 
