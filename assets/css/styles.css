@@ -600,6 +600,14 @@ img {
   overflow: initial;
 }
 
+.menu__tabs .swiper-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 3rem;
+}
+
 /*=============== NEW SECTION ===============*/
 
 /*=============== CONTACT SECTION ===============*/
