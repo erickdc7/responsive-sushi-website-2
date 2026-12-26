@@ -855,6 +855,11 @@ img {
     top: -8rem;
     font-size: 12rem;
   }
+
+  .menu__text-2 {
+    bottom: 0;
+    font-size: 12rem;
+  }
 }
 
 /* For 2K resolutions <> */
