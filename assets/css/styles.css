@@ -608,6 +608,11 @@ img {
   margin-bottom: 3rem;
 }
 
+.menu__tabs .swiper-slide {
+  width: initial;
+  height: initial;
+}
+
 /*=============== NEW SECTION ===============*/
 
 /*=============== CONTACT SECTION ===============*/
