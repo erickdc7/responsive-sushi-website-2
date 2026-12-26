@@ -846,6 +846,10 @@ img {
   .menu .section__title {
     margin-bottom: 2rem;
   }
+
+  .menu__container {
+    padding-bottom: 6rem;
+  }
 }
 
 /* For 2K resolutions <> */
