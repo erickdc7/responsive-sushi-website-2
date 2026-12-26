@@ -842,6 +842,10 @@ img {
     width: 420px;
     right: -6rem;
   }
+
+  .menu .section__title {
+    margin-bottom: 2rem;
+  }
 }
 
 /* For 2K resolutions <> */
