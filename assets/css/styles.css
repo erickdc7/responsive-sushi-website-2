@@ -865,6 +865,11 @@ img {
     column-gap: 1.5rem;
     margin-bottom: 6rem;
   }
+
+  .menu__button {
+    padding: 0.5rem 1rem;
+    font-size: var(--normal-font-size);
+  }
 }
 
 /* For 2K resolutions <> */
