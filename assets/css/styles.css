@@ -875,6 +875,10 @@ img {
     grid-template-columns: repeat(3, 304px);
     column-gap: 4rem;
   }
+
+  .menu__card {
+    padding: 2rem 2rem 2.5rem;
+  }
 }
 
 /* For 2K resolutions <> */
