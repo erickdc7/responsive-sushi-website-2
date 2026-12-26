@@ -884,6 +884,10 @@ img {
     width: 240px;
     height: 240px;
   }
+
+  .menu__img {
+    width: 150px;
+  }
 }
 
 /* For 2K resolutions <> */
