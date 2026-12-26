@@ -850,6 +850,11 @@ img {
   .menu__container {
     padding-bottom: 6rem;
   }
+
+  .menu__text-1 {
+    top: -8rem;
+    font-size: 12rem;
+  }
 }
 
 /* For 2K resolutions <> */
