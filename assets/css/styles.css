@@ -879,6 +879,11 @@ img {
   .menu__card {
     padding: 2rem 2rem 2.5rem;
   }
+
+  .menu__blob {
+    width: 240px;
+    height: 240px;
+  }
 }
 
 /* For 2K resolutions <> */
