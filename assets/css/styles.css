@@ -613,6 +613,11 @@ img {
   height: initial;
 }
 
+.menu__tabs .swiper-slide-thumb-active {
+  background-color: var(--white-color);
+  color: var(--first-color);
+}
+
 /*=============== NEW SECTION ===============*/
 
 /*=============== CONTACT SECTION ===============*/
