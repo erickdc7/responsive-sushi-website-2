@@ -629,6 +629,11 @@ img {
   text-align: center;
 }
 
+.new__data img,
+.new__text-1 {
+  position: absolute;
+}
+
 /*=============== CONTACT SECTION ===============*/
 
 /*=============== FOOTER ===============*/
