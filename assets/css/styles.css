@@ -619,6 +619,10 @@ img {
 }
 
 /*=============== NEW SECTION ===============*/
+.new__container {
+  row-gap: 5rem;
+  padding-bottom: 6rem;
+}
 
 /*=============== CONTACT SECTION ===============*/
 
