@@ -624,6 +624,11 @@ img {
   padding-bottom: 6rem;
 }
 
+.new__data {
+  position: relative;
+  text-align: center;
+}
+
 /*=============== CONTACT SECTION ===============*/
 
 /*=============== FOOTER ===============*/
