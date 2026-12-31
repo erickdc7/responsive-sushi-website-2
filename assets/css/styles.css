@@ -640,6 +640,14 @@ img {
   left: 0;
 }
 
+.new__flower-2 {
+  width: 20px;
+  left: 0;
+  right: 0;
+  bottom: -2rem;
+  margin-inline: auto;
+}
+
 /*=============== CONTACT SECTION ===============*/
 
 /*=============== FOOTER ===============*/
