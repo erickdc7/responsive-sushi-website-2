@@ -634,6 +634,12 @@ img {
   position: absolute;
 }
 
+.new__flower-1 {
+  width: 20px;
+  top: 3rem;
+  left: 0;
+}
+
 /*=============== CONTACT SECTION ===============*/
 
 /*=============== FOOTER ===============*/
