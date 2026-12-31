@@ -648,6 +648,12 @@ img {
   margin-inline: auto;
 }
 
+.new__leaf-1 {
+  width: 30px;
+  top: 0.5rem;
+  right: 0;
+}
+
 /*=============== CONTACT SECTION ===============*/
 
 /*=============== FOOTER ===============*/
